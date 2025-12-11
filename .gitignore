@@ -1,0 +1,89 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# .NET
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Properties/PublishProfiles/
+*.pubxml
+*.pubxml.user
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio
+.vs/
+*.vsidx
+*.vspscc
+*.vsp
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# Azure
+publish/
+*.zip
+deploy.zip
+publish.zip
+
+# Environment variables
+.env
+.env.local
+*.env
+
+# Secrets
+client_secrets.json
+**/client_secrets.json
+
+# Large media files
+*.mp4
+*.mov
+*.avi
+demo.mp4
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+

@@ -1,0 +1,598 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "intents": [
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": [
+            "quit it",
+            "quit",
+            "nada",
+            "bye",
+            "that is all",
+            "that\u0027s all",
+            "good bye",
+            "cancel",
+            "stop"
+          ]
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "AskChatGPTIntent",
+          "samples": [
+            "Beyond {question}",
+            "Affirmative {question}",
+            "Enough {question}",
+            "Undoubtedly {question}",
+            "Without a doubt {question}",
+            "Of course {question}",
+            "absolutely {question}",
+            "indeed {question}",
+            "Thus {question}",
+            "The  {question}",
+            "Surely {question}",
+            "Got that {question}",
+            "Got {question}",
+            "Understanding {question}",
+            "Understand {question}",
+            "Fact {question}",
+            "Base {question}",
+            "Basing {question}",
+            "Based {question}",
+            "Due {question}",
+            "Account {question}",
+            "Accounting {question}",
+            "Assume {question}",
+            "Assuming {question}",
+            "Granted  {question}",
+            "taking {question}",
+            "take {question}",
+            "feeling {question}",
+            "thinking {question}",
+            "think {question}",
+            "Reflect {question}",
+            "Reflecting {question}",
+            "keeping {question}",
+            "regarding {question}",
+            "regard {question}",
+            "question {question}",
+            "consider {question}",
+            "given {question}",
+            "Considering {question}",
+            "thank {question}",
+            "eventually {question}",
+            "up {question}",
+            "down {question}",
+            "later {question}",
+            "sooner {question}",
+            "eventualy {question}",
+            "it\u0027d {question}",
+            "it\u0027ll {question}",
+            "of {question}",
+            "nowaday {question}",
+            "nowadays {question}",
+            "lately {question}",
+            "forever {question}",
+            "deal {question}",
+            "good {question}",
+            "nice {question}",
+            "somewhere {question}",
+            "someday {question}",
+            "recently {question}",
+            "whatever {question}",
+            "then {question}",
+            "now {question}",
+            "sometimes {question}",
+            "sometime {question}",
+            "feels {question}",
+            "feels like {question}",
+            "feel {question}",
+            "sounds like {question}",
+            "sounds {question}",
+            "sound {question}",
+            "they\u0027re {question}",
+            "they\u0027d {question}",
+            "they\u0027ll {question}",
+            "she\u0027ll {question}",
+            "he\u0027d {question}",
+            "she\u0027d {question}",
+            "he\u0027s {question}",
+            "we\u0027ll {question}",
+            "i\u0027ll {question}",
+            "she\u0027s {question}",
+            "we\u0027d {question}",
+            "i\u0027d {question}",
+            "I {question}",
+            "someone {question}",
+            "Something {question}",
+            "next {question}",
+            "try {question}",
+            "ni {question}",
+            "nothing {question}",
+            "it\u0027s {question}",
+            "chat {question}",
+            "let {question}",
+            "let\u0027s {question}",
+            "talk {question}",
+            "graciously {question}",
+            "kindly {question}",
+            "continue {question}",
+            "Please {question}",
+            "wait {question}",
+            "hold {question}",
+            "girl {question}",
+            "boy {question}",
+            "Dude {question}",
+            "mean {question}",
+            "another {question}",
+            "serious {question}",
+            "blah {question}",
+            "right {question}",
+            "um {question}",
+            "alrighty {question}",
+            "Alright {question}",
+            "Like {question}",
+            "seriously {question}",
+            "frankly {question}",
+            "honestly {question}",
+            "actually {question}",
+            "anyway {question}",
+            "its {question}",
+            "it {question}",
+            "Her {question}",
+            "His {question}",
+            "Our {question}",
+            "My {question}",
+            "here {question}",
+            "those {question}",
+            "these {question}",
+            "unless {question}",
+            "if {question}",
+            "yet {question}",
+            "While {question}",
+            "or {question}",
+            "their {question}",
+            "therefore {question}",
+            "before {question}",
+            "after {question}",
+            "with {question}",
+            "on {question}",
+            "as {question}",
+            "Because {question}",
+            "me {question}",
+            "they {question}",
+            "z {question}",
+            "y {question}",
+            "x {question}",
+            "w {question}",
+            "v {question}",
+            "u {question}",
+            "s {question}",
+            "r {question}",
+            "q {question}",
+            "p {question}",
+            "o {question}",
+            "n {question}",
+            "m {question}",
+            "l {question}",
+            "j {question}",
+            "t {question}",
+            "h {question}",
+            "g {question}",
+            "f {question}",
+            "e {question}",
+            "d {question}",
+            "c {question}",
+            "b {question}",
+            "she {question}",
+            "he {question}",
+            "nada {question}",
+            "nope {question}",
+            "ahan {question}",
+            "to {question}",
+            "God {question}",
+            "hell {question}",
+            "any {question}",
+            "however {question}",
+            "additionally {question}",
+            "although {question}",
+            "but {question}",
+            "thanks {question}",
+            "gee {question}",
+            "yikes {question}",
+            "oo {question}",
+            "oops {question}",
+            "uh {question}",
+            "uh-oh {question}",
+            "yep {question}",
+            "yeah {question}",
+            "ugh {question}",
+            "oh {question}",
+            "overall {question}",
+            "at {question} ",
+            "by {question}",
+            "perfect {question}",
+            "great {question}",
+            "all {question}",
+            "an {question}",
+            "a {question}",
+            "k {question}",
+            "cool {question}",
+            "Also {question}",
+            "over {question}",
+            "that\u0027s {question}",
+            "upon {question}",
+            "for {question}",
+            "not {question}",
+            "there {question}",
+            "this {question} ",
+            "that {question}",
+            "in {question}",
+            "na {question}",
+            "ah {question}",
+            "wow {question}",
+            "yes {question}",
+            "no {question}",
+            "Definitely {question}",
+            "the {question}",
+            "we\u0027re {question}",
+            "I\u0027m {question}",
+            "since {question}",
+            "hence {question}",
+            "anyways {question}",
+            "well {question}",
+            "and {question}",
+            "okay {question}",
+            "ok {question}",
+            "Sure {question}",
+            "hey {question}",
+            "hi {question}",
+            "hello {question}",
+            "We {question}",
+            "Hmm {question}",
+            "umm {question}",
+            "aa {question}",
+            "You {question}",
+            "echo {question}",
+            "chatbot {question}",
+            "AI {question}",
+            "ask {question}",
+            "get  {question}",
+            "and  {question}",
+            "so {question}",
+            "Alexa {question}"
+          ]
+        },
+        {
+          "name": "AMAZON.YesIntent",
+          "samples": [
+            "thanks",
+            "oh yes",
+            "ah",
+            "un",
+            "unn",
+            "a",
+            "aa",
+            "umm",
+            "hmmm",
+            "o yes",
+            "ahan",
+            "cool",
+            "okay",
+            "alright",
+            "sure",
+            "yes"
+          ]
+        },
+        {
+          "name": "AMAZON.NoIntent",
+          "samples": [
+            "not a thing",
+            "nope",
+            "nien",
+            "ni",
+            "no",
+            "not needed",
+            "no thanks",
+            "nooo",
+            "noo",
+            "not a problem",
+            "no problem",
+            "nada",
+            "nothing"
+          ]
+        },
+        {
+          "name": "AMAZON.ResumeIntent",
+          "samples": [
+            "don\u0027t leave",
+            "don\u0027t go",
+            "stay",
+            "holdup",
+            "hold on",
+            "hold",
+            "wait",
+            "resume",
+            "continue"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "WhatIntent",
+          "samples": [
+            "what\u0027s {question}",
+            "What {question}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "WhyIntent",
+          "samples": [
+            "why\u0027s {question}",
+            "why {question}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "HowIntent",
+          "samples": [
+            "How {question} "
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "WhoIntent",
+          "samples": [
+            "Who\u0027s {question}",
+            "Who {question}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "WhenIntent",
+          "samples": [
+            "When\u0027s {question}",
+            "When {question}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "WhoseIntent",
+          "samples": [
+            "Whose {question}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "WhereIntent",
+          "samples": [
+            "Where\u0027s {question}",
+            "Where {question}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "WhichIntent",
+          "samples": [
+            "Which {question}"
+          ]
+        },
+        {
+          "slots": [],
+          "name": "TryAgainIntent",
+          "samples": [
+            "a",
+            " Z",
+            " Y",
+            " X",
+            " W",
+            " V",
+            " U",
+            " S",
+            " R",
+            " Q",
+            " P",
+            " O",
+            " M",
+            " L",
+            " J",
+            " T",
+            " H",
+            " G",
+            " F",
+            " E",
+            " D",
+            " C",
+            " B"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "DoIntent",
+          "samples": [
+            "Did {question}",
+            "Does {question}",
+            "Do {question}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "HaveIntent",
+          "samples": [
+            "Had {question}",
+            "Has {question}",
+            "Have {question}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "CouldIntent",
+          "samples": [
+            "Might {question}",
+            "May {question}",
+            "should {question}",
+            "shall {question}",
+            "would {question}",
+            "will {question}",
+            "can {question}",
+            "Could {question}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "AreIntent",
+          "samples": [
+            "Were {question}",
+            "Am {question}",
+            "Are {question}",
+            "Was {question}",
+            "Is {question}"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "question",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "TellIntent",
+          "samples": [
+            "select {question}",
+            "decide {question}",
+            "choose {question}",
+            "pick {question}",
+            "point out {question}",
+            "hint {question}",
+            "advise {question}",
+            "present {question}",
+            "put {question}",
+            "offer {question}",
+            "propose {question}",
+            "recommend {question}",
+            "suggest {question}",
+            "scan {question}",
+            "give {question}",
+            "get {question}",
+            "look {question}",
+            "look up {question}",
+            "Search {question}",
+            "Find {question}",
+            "Show {question}",
+            "Tell {question}"
+          ]
+        },
+        {
+          "name": "HealthSummaryIntent",
+          "samples": [
+            "open health summary",
+            "read my health summary",
+            "health summary",
+            "read health summary",
+            "open my health summary",
+            "start health summary"
+          ]
+        },
+        {
+          "slots": [
+            {
+              "name": "response",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "name": "TeachBackResponseIntent",
+          "samples": [
+            "{response}",
+            "I will {response}",
+            "I'll {response}",
+            "I should {response}",
+            "I need to {response}"
+          ]
+        }
+      ],
+      "types": [],
+      "invocationName": "voice assistant"
+    }
+  }
+}
